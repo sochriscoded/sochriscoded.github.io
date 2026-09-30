@@ -64,11 +64,15 @@ imageHeight = 120
 
   [[params.profileMode.buttons]]
   name = "Codeburg"
-  url = "https://www.codeburg.org/chriscoded"
+  url = "https://www.codeberg.org/chriscoded"
 
 [[params.socialIcons]]
 name = "twitter"
 url = "www.x.com/sochriscoded"
+
+[[params.socialIcons]]
+name = "substack"
+url = "sochriscoded.substack.com/"
 
 [[params.socialIcons]]
 name = "youtube"
