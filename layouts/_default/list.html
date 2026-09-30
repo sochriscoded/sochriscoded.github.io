@@ -40,6 +40,12 @@
 
 {{- $pages := union .RegularPages .Sections }}
 
+{{- /* A section can show only one blog's posts by setting params.blogTag
+       (content/blog/_index.md sets "tech"). */ -}}
+{{- with .Params.blogTag }}
+{{- $pages = where $pages "Params.tags" "intersect" (slice .) }}
+{{- end }}
+
 {{- if .IsHome }}
 {{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections }}
 {{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true"  }}

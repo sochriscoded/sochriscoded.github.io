@@ -33,13 +33,20 @@
 {{- end }}
 {{- end }}
 
-{{- /* Latest post. site.RegularPages already excludes drafts/future/expired
-       and is sorted date-descending, so `with` renders NOTHING today. */ -}}
-{{- with first 1 (where site.RegularPages "Section" "blog") }}
-<section class="home-section" id="latest-post">
+{{- /* Latest post from each blog. Blog posts all live in content/blog/ and
+       are sorted into a blog by tag. site.RegularPages already excludes
+       drafts/future/expired and is sorted date-descending, so a blog with no
+       published posts renders NOTHING. */ -}}
+{{- $blogPosts := where site.RegularPages "Section" "blog" }}
+{{- $blogs := slice
+  (dict "tag" "tech" "id" "latest-post" "heading" "Latest from the Blog" "url" "/blog/")
+  (dict "tag" "tas" "id" "latest-tas" "heading" "Latest from The Tiber and the Susquehanna" "url" "/tiber-and-susquehanna/") }}
+{{- range $blog := $blogs }}
+{{- with first 1 (where $blogPosts "Params.tags" "intersect" (slice $blog.tag)) }}
+<section class="home-section" id="{{ $blog.id }}">
   <header class="home-section-header">
-    <h2 class="home-section-title">Latest Post</h2>
-    <a class="home-section-more" href="{{ "/blog/" | relURL }}">All posts &rarr;</a>
+    <h2 class="home-section-title">{{ $blog.heading }}</h2>
+    <a class="home-section-more" href="{{ $blog.url | relURL }}">All posts &rarr;</a>
   </header>
   {{- range . }}
   {{- $post := . }}
@@ -63,6 +70,7 @@
   </article>
   {{- end }}
 </section>
+{{- end }}
 {{- end }}
 
 {{- end }}

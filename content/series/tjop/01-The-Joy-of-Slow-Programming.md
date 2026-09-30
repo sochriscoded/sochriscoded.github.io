@@ -8,7 +8,7 @@ exercises      = []
 resources      = [
   
 ]
-tags = ["tjosp_cl"]
+tags = ["tjop"]
 +++
 ## Video Link
 

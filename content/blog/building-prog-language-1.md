@@ -2,6 +2,7 @@
 date = '2026-04-16T15:14:13-06:00'
 draft = true
 title = 'Building Prog Language 1'
+tags = ['tech']
 +++
 
 > "Any sufficiently advanced technology is indistigushable from magic." - Arthur C. Clarke.

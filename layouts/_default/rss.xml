@@ -27,6 +27,9 @@
 {{- else }}
 {{- $pages = $pctx.Pages }}
 {{- end }}
+{{- with .Params.blogTag }}
+{{- $pages = where $pages "Params.tags" "intersect" (slice .) }}
+{{- end }}
 {{- $limit := site.Config.Services.RSS.Limit }}
 {{- if ge $limit 1 }}
 {{- $pages = $pages | first $limit }}

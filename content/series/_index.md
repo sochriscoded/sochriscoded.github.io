@@ -1,4 +1,4 @@
 +++
-title = "Slow Learning"
-description = "AI speeds things up. Take some time to slow down and enjoy the art of learning."
+title = "The Joy of Programming"
+description = "Programming isn't just a technical skill, it is an art. In this series, we will learn to appreciate as such."
 +++

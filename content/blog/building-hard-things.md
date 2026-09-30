@@ -1,7 +1,8 @@
 +++
 date = '2026-09-03T15:14:13-06:00'
-draft = false
+draft = true
 title = 'Building Hard Things'
+tags = ['tech']
 +++
 
 ## To Do Hard Things

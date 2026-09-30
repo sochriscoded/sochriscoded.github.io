@@ -11,6 +11,12 @@ url = "/blog/"
 weight = 10
 
 [[menu.main]]
+identifier = "tas"
+name = "Tiber & Susquehanna"
+url = "/tiber-and-susquehanna/"
+weight = 15
+
+[[menu.main]]
 identifier = "series"
 name = "Learn"
 url = "/series/"
