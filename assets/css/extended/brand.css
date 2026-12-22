@@ -19,6 +19,10 @@
     --font-display: 'EB Garamond', Garamond, Georgia, serif;
     --font-body:    'IBM Plex Sans', 'Segoe UI', sans-serif;
 
+    /* Michroma only comes in weight 400, so a stroke thickens it.
+       Raise this for a heavier logo face. */
+    --logo-stroke:  0.045em;
+
     /* Type scale, about 1.25x per step. Phones override it at the bottom. */
     --text-sm:   15px;  /* dates, labels, breadcrumbs */
     --text-base: 18px;  /* body, buttons, h5, h6 */
@@ -150,6 +154,14 @@ h1, h2, h3, h4, h5, h6 {
     line-height: 1.4;
     letter-spacing: 0;
     text-transform: none;
+}
+
+/* Everything set in --font-logo. */
+.logo a,
+.profile h1,
+.home-section-title {
+    -webkit-text-stroke: var(--logo-stroke) currentColor;
+    letter-spacing: 0.03em;
 }
 
 /* ---------- Header and footer ---------- */
