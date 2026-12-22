@@ -1,21 +1,21 @@
 +++
-date = '2026-12-210T23:07:35-06:00'
+date = '2026-12-21T23:07:35-06:00'
 draft = false
-title = 'Brother Joseph's Prayer Book'
+title = "Brother Joseph's Prayer Book"
 tags = ['tas']
 +++
 
 In 2020, I began in earnest a faith crisis that had started with a simple question roughly 6 years prior. This experience changed me both for the better, and for the worse. While I am now able to express my faith in ways that before were only "holy envy," I found myself lost in a spiritual desert.
 
-By 2021, I was "spiritual homeless" and although was attending the LDS church in my hometown, it didn't feel meaningful or even useful. I was willing to, but afraid of, engaging with other religions and denominations within Christianity. I felt more disconnected from God than I had ever before.
+By 2021, I was "spiritually homeless" and although was attending the LDS church in my hometown, it didn't feel meaningful or even useful. I was willing to, but afraid of, engaging with other religions and denominations within Christianity. I felt more disconnected from God than I had ever before.
 
 But it was around early December, in seeking something that had once sparked within me so frequently that was now as dead as a cold ember, I came across a [youtube video](https://www.youtube.com/watch?v=l1wHyMR_SCA&list=RDl1wHyMR_SCA&start_radio=1&pp=ygUUYWRlc3RlIGZpZGVsZXMgb3JnYW6gBwE%3D) of Westminster Abbey's Christmas Eve Vigil.
 
 I felt so spiritually moved by this performance and the beauty of Anglicanism, which is really just the beauty of Catholicism, that I began to learn more about the Book of Common Prayer, and the more liturgical way of life.
 
-Today, the Book of Common Prayer sits on my shelf as a frequent tool that I turn to in my daily life. I was more active in the Episcopal Church for several years, even sitting on the vesty and contemplating the priesthood as a part of that church, but life has since moved me in a different direction.
+Today, the Book of Common Prayer sits on my shelf as a frequent tool that I turn to in my daily life. I was more active in the Episcopal Church for several years, even sitting on the vestry and contemplating the priesthood as a part of that church, but life has since moved me in a different direction.
 
-I am, as one could put it in a tounge-in-cheek way, between the Thames and Tiber, with a finger in the Great Salt Lake. Or in other words: I am an "Anglican Catholic with Mormon Characteristics" or "Culturally Mormon, Theologically Anglican Catholic."
+I am, as one could put it in a tongue-in-cheek way, between the Thames and Tiber, with a finger in the Great Salt Lake. Or in other words: I am an "Anglican Catholic with Mormon Characteristics" or "Culturally Mormon, Theologically Anglican Catholic."
 
 These dark nights of the soul can change a person, grow them, and show unto them what they lack currently.
 
