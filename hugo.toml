@@ -48,12 +48,17 @@ weight = 30
 [params]
   math = true
 
+[params.assets]
+  theme_color = "#000000"
+  msapplication_TileColor = "#000000"
+
 
 [params.profileMode]
 enabled = true
 title = "Chris Coded"
 subtitle = "Southern Hospitality Flavored Computer Science"
-imageUrl = "logo.png"
+# Old-palette logo, hidden from the homepage hero. Uncomment to bring it back.
+# imageUrl = "logo.png"
 imageTitle = "Chris Coded"
 imageWidth = 120
 imageHeight = 120
